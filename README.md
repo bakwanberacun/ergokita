@@ -166,8 +166,9 @@ ergokita/
 │   ├── ergo-cli/       # command-line interface
 │   ├── ergo-core/      # shared types, geometry, and validation
 │   ├── ergo-methods/   # RULA, REBA, OWAS, NIOSH, and other methods
+│   ├── ergo-report/    # CSV and PDF report generation
 │   ├── ergo-storage/   # SQLite-backed local storage
-│   └── ergo-report/    # CSV and PDF report generation
+│   └── ergo-vision/    # image-based angle analysis support
 ├── .github/workflows/  # automated binary builds
 ├── Cargo.toml          # Rust workspace configuration
 └── README.md
