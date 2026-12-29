@@ -1,0 +1,11 @@
+[package]
+name = "ergo-methods"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ergo-core = { path = "../ergo-core" }
+serde.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

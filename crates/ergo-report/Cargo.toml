@@ -1,0 +1,13 @@
+[package]
+name = "ergo-report"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ergo-core = { path = "../ergo-core" }
+ergo-methods = { path = "../ergo-methods" }
+csv.workspace = true
+printpdf.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

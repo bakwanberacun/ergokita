@@ -1,0 +1,18 @@
+[package]
+name = "ergo-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ergo-core = { path = "../ergo-core" }
+ergo-vision = { path = "../ergo-vision" }
+ergo-methods = { path = "../ergo-methods" }
+ergo-storage = { path = "../ergo-storage" }
+ergo-report = { path = "../ergo-report" }
+image.workspace = true
+chrono.workspace = true
+eframe.workspace = true
+egui.workspace = true
+rfd.workspace = true
+serde.workspace = true
+serde_json.workspace = true
