@@ -52,12 +52,12 @@ On Debian or Ubuntu, the Linux desktop build may require:
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y \\
-  libxcb-render0-dev \\
-  libxcb-shape0-dev \\
-  libxcb-xfixes0-dev \\
-  libxkbcommon-dev \\
-  libssl-dev \\
+sudo apt-get install -y \
+  libxcb-render0-dev \
+  libxcb-shape0-dev \
+  libxcb-xfixes0-dev \
+  libxkbcommon-dev \
+  libssl-dev \
   libgtk-3-dev
 ```
 
@@ -212,7 +212,7 @@ ergokita/
 
 Contributions are welcome. Before submitting a change:
 
-1. Create a focused branch for this change.
+1. Create a focused branch for the change.
 2. Run `cargo fmt --all`.
 3. Run `cargo test --workspace`.
 4. Describe the motivation and validation steps in the pull request.
