@@ -52,12 +52,12 @@ On Debian or Ubuntu, the Linux desktop build may require:
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y \
-  libxcb-render0-dev \
-  libxcb-shape0-dev \
-  libxcb-xfixes0-dev \
-  libxkbcommon-dev \
-  libssl-dev \
+sudo apt-get install -y \\
+  libxcb-render0-dev \\
+  libxcb-shape0-dev \\
+  libxcb-xfixes0-dev \\
+  libxkbcommon-dev \\
+  libssl-dev \\
   libgtk-3-dev
 ```
 
@@ -154,6 +154,24 @@ The generated executables are located in:
 
 The repository also includes a GitHub Actions workflow that builds Windows and Linux desktop binaries when a `v*` tag is pushed or the workflow is started manually.
 
+## Instalasi & Keamanan (Windows / Linux)
+
+Binary rilis Windows dan Linux dibuat otomatis oleh GitHub Actions. Unduh binary serta `SHA256SUMS.txt` dari bagian **Releases** di GitHub.
+
+Untuk memverifikasi integritas file, tempatkan binary sesuai struktur folder yang tercantum di `SHA256SUMS.txt` (`ErgoKita-Windows-x64/ergo-app.exe` dan `ErgoKita-Linux-x64/ergo-app`) di folder yang sama dengan file checksum, lalu jalankan:
+
+```bash
+sha256sum -c SHA256SUMS.txt
+```
+
+Pastikan hasil verifikasi menunjukkan `OK` untuk setiap file. Checksum membantu memastikan file yang diunduh cocok dengan manifest rilis, tetapi bukan bukti bahwa program bebas dari malware.
+
+Di Windows, peringatan Smart App Control atau Microsoft Defender dapat muncul karena binary belum ditandatangani dengan sertifikat code-signing berbayar. Untuk pemeriksaan tambahan, Anda dapat memindai binary melalui [VirusTotal](https://www.virustotal.com/) atau membangun binary sendiri dari source code:
+
+```bash
+cargo build --release -p ergo-app
+```
+
 ## Testing
 
 Run all workspace tests:
@@ -169,7 +187,7 @@ For property-based tests, ensure the workspace dependencies are available and ru
 ```text
 ergokita/
 ├── crates/
-│   ├── ergo-app/       # egui/eframe desktop application
+│   ├── ergo-app/       # egui/eframe desktop UI
 │   ├── ergo-cli/       # command-line interface
 │   ├── ergo-core/      # shared types, geometry, and validation
 │   ├── ergo-methods/   # RULA, REBA, OWAS, NIOSH, and other methods
@@ -194,7 +212,7 @@ ergokita/
 
 Contributions are welcome. Before submitting a change:
 
-1. Create a focused branch for the change.
+1. Create a focused branch for this change.
 2. Run `cargo fmt --all`.
 3. Run `cargo test --workspace`.
 4. Describe the motivation and validation steps in the pull request.
