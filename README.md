@@ -154,19 +154,19 @@ The generated executables are located in:
 
 The repository also includes a GitHub Actions workflow that builds Windows and Linux desktop binaries when a `v*` tag is pushed or the workflow is started manually.
 
-## Instalasi & Keamanan (Windows / Linux)
+## Installation & Security (Windows / Linux)
 
-Binary rilis Windows dan Linux dibuat otomatis oleh GitHub Actions. Unduh binary serta `SHA256SUMS.txt` dari bagian **Releases** di GitHub.
+Windows and Linux release binaries are built automatically by GitHub Actions. Download the binary and `SHA256SUMS.txt` from the **Releases** section on GitHub.
 
-Untuk memverifikasi integritas file, tempatkan binary sesuai struktur folder yang tercantum di `SHA256SUMS.txt` (`ErgoKita-Windows-x64/ergo-app.exe` dan `ErgoKita-Linux-x64/ergo-app`) di folder yang sama dengan file checksum, lalu jalankan:
+To verify file integrity, place the binary in the folder structure listed in `SHA256SUMS.txt` (`ErgoKita-Windows-x64/ergo-app.exe` and `ErgoKita-Linux-x64/ergo-app`) alongside the checksum file, then run:
 
 ```bash
 sha256sum -c SHA256SUMS.txt
 ```
 
-Pastikan hasil verifikasi menunjukkan `OK` untuk setiap file. Checksum membantu memastikan file yang diunduh cocok dengan manifest rilis, tetapi bukan bukti bahwa program bebas dari malware.
+Make sure every verification result shows `OK`. Checksums confirm that the downloaded files match the release manifest, but they do not prove that the program is malware-free.
 
-Di Windows, peringatan Smart App Control atau Microsoft Defender dapat muncul karena binary belum ditandatangani dengan sertifikat code-signing berbayar. Untuk pemeriksaan tambahan, Anda dapat memindai binary melalui [VirusTotal](https://www.virustotal.com/) atau membangun binary sendiri dari source code:
+On Windows, Smart App Control or Microsoft Defender may display a warning because the binary is not signed with a paid code-signing certificate. For additional inspection, you can scan the binary with [VirusTotal](https://www.virustotal.com/) or build the binary yourself from the source code:
 
 ```bash
 cargo build --release -p ergo-app
