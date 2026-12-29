@@ -4,6 +4,13 @@ ErgoKita is a Rust-based ergonomic assessment toolkit that combines a desktop ap
 
 > **AI-assisted project:** ErgoKita was developed with the assistance of AI for design, coding, and documentation support.
 
+## Screenshots
+
+<p align="center">
+  <img src=".github/workflows/Screenshot%20From%202026-12-29%2014-39-24.png" alt="ErgoKita desktop application screenshot" width="48%">
+  <img src=".github/workflows/Screenshot%20From%202026-12-29%2014-39-58.png" alt="ErgoKita ergonomic assessment screenshot" width="48%">
+</p>
+
 ## Features
 
 ### Desktop application
