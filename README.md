@@ -14,4 +14,4 @@
 
 1. Clone repository ini:
    ```bash
-   git clone [https://github.com/bakwanberacun/ergokita.git](https://github.com/bakwanberacun/ergokita.git)
+   git clone https://github.com/bakwanberacun/ergokita.git && cd ergokita
