@@ -166,7 +166,7 @@ sha256sum -c SHA256SUMS.txt
 
 Make sure every verification result shows `OK`. Checksums confirm that the downloaded files match the release manifest, but they do not prove that the program is malware-free.
 
-On Windows, Smart App Control or Microsoft Defender may display a warning because the binary is not signed with a paid code-signing certificate. For additional inspection, you can scan the binary with [VirusTotal](https://www.virustotal.com/) or build the binary yourself from the source code:
+For Windows additional inspection, you can scan the binary with [VirusTotal](https://www.virustotal.com/) or build the binary yourself from the source code:
 
 ```bash
 cargo build --release -p ergo-app
